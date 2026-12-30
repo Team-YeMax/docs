@@ -4,7 +4,7 @@
 
 # YeMax Docs
 
-**Руководства по созданию плагинов и наборов иконок для YeMax Android**
+**Руководства по созданию плагинов и наборов иконок для YeMax**
 
 [![Плагины](https://img.shields.io/badge/QuickJS-API_1-6C48DE?style=for-the-badge&logo=javascript&logoColor=white)](plugins/README.md)
 [![Иконки](https://img.shields.io/badge/YeIcons-1-167D68?style=for-the-badge)](icons/README.md)
