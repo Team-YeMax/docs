@@ -1,0 +1,21 @@
+{
+  "api": 1,
+  "id": "quickkit",
+  "name": "QuickKit",
+  "version": "1.0.0",
+  "description": "Считает корень числа, ведёт локальный счётчик и ищет статьи в Википедии.",
+  "main": "main.js",
+  "avatar": "images/avatar.png",
+  "screenshots": ["images/settings.png", "images/result.png"],
+  "permissions": ["storage", "internet"],
+  "commands": [
+    {"name": "sqrt", "description": "Квадратный корень · /sqrt 144"},
+    {"name": "count", "description": "Прибавить единицу · /count reset для сброса"},
+    {"name": "wiki", "description": "Поиск · /wiki Москва"}
+  ],
+  "settings": [
+    {"type": "switch", "key": "labels", "title": "Подписывать результат", "default": true},
+    {"type": "select", "key": "language", "title": "Язык Википедии", "items": ["Русский", "English"], "default": 0},
+    {"type": "input", "key": "caption", "title": "Название счётчика", "default": "Счётчик"}
+  ]
+}

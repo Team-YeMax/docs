@@ -1,0 +1,20 @@
+{
+  "api": 1,
+  "id": "librarykit",
+  "name": "LibraryKit",
+  "version": "1.0.0",
+  "description": "Локальные вычисления, даты, поиск, CSV, Base64 и обработка ссылок без доступа в интернет.",
+  "main": "main.js",
+  "permissions": ["arithmetic", "text_and_serialization", "dates", "collections", "binary_values_in_memory", "settings"],
+  "commands": [
+    {"name":"calc","description":"Вычислить выражение · /calc sqrt(144)+2**3"},
+    {"name":"sum","description":"Точное сложение · /sum 0.1 0.2"},
+    {"name":"tomorrow","description":"Следующий день UTC · /tomorrow 2026-02-28"},
+    {"name":"city","description":"Поиск по списку · /city Моска"},
+    {"name":"csv","description":"Первая строка · /csv один,два"},
+    {"name":"encode","description":"UTF-8 в Base64 · /encode Привет"},
+    {"name":"plain","description":"Текст HTML · /plain <p>Привет</p>"},
+    {"name":"query","description":"Сформировать ссылку · /query YeMax"}
+  ],
+  "settings": [{"type":"switch","key":"pretty","title":"Пробелы между значениями CSV","default":true}]
+}

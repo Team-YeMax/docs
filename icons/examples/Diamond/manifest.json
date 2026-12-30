@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "name": "Ye Diamond",
+  "author": "YeMax",
+  "version": "1.0",
+  "tintable": true,
+  "mapping": {
+    "chats": "message"
+  }
+}

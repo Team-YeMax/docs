@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "name": "Ye Orbit",
+  "tintable": true,
+  "mapping": {
+    "settings": "orbit",
+    "settings_fill": "orbit",
+    "chats": "message",
+    "message_fill": "message"
+  }
+}
